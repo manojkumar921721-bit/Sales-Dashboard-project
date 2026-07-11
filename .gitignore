@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python Environment
+.python-version
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Power BI Cache
+*.pbix.autosave
+
+# Excel Temporary Files
+~$*.xlsx
+
+# CSV Backup Files
+*.bak
+
+# IDE
+.idea/
+
+# Build Files
+dist/
+build/
