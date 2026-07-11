@@ -1,179 +1,85 @@
-# 📊 Sales Dashboard Analysis
+# 📊 Sales Dashboard
 
-An end-to-end Sales Analytics project that uses SQL, Python, and Power BI to analyze sales performance, identify business trends, and provide actionable insights through an interactive dashboard.
+## Overview
+This project analyzes sales performance using Python and Power BI. The dataset was cleaned and transformed using Pandas, and an interactive dashboard was created in Power BI to track key business metrics and sales trends.
 
-## 📖 Project Overview
-
-This project analyzes retail sales data to understand business performance across products, categories, regions, and customers. The analysis includes data cleaning, exploratory data analysis (EDA), SQL-based business queries, and an interactive Power BI dashboard.
-
-The goal is to help stakeholders monitor key performance indicators (KPIs), identify growth opportunities, and support data-driven decision-making.
-
-## 🎯 Business Problem
-
-Retail businesses generate large volumes of sales data every day. Without proper analysis, it becomes difficult to identify high-performing products, profitable regions, seasonal trends, and customer purchasing behavior.
-
-This project aims to transform raw sales data into meaningful business insights that support strategic decisions.
-
-## ✅ Project Objectives
-
+## Objectives
 - Analyze overall sales performance.
 - Identify top-performing products and categories.
 - Compare sales across different regions.
-- Monitor monthly sales trends.
-- Build an interactive Power BI dashboard.
-- Generate actionable business recommendations.
+- Monitor sales trends over time.
+- Build an interactive dashboard for business insights.
 
-## 📂 Dataset Information
+## Tools Used
+- Python
+- Pandas
+- Jupyter Notebook
+- Power BI
 
-| Attribute | Details |
-|-----------|----------|
-| Dataset | Superstore Sales Dataset |
-| Source | Kaggle |
-| Records | 9,994 |
-| Columns | 21 |
-| Format | CSV |
-
-## 🛠️ Technology Stack
-
-| Tool | Purpose |
-|------|---------|
-| SQL | Business analysis |
-| Python | Data cleaning & EDA |
-| Pandas | Data manipulation |
-| NumPy | Numerical analysis |
-| Matplotlib | Data visualization |
-| Power BI | Interactive dashboard |
-| DAX | KPI calculations |
-| Git & GitHub | Version control |
-
-## 🔄 Project Workflow
-
-```text
-Raw Sales Data
-       │
-       ▼
-Data Cleaning (Python)
-       │
-       ▼
-Exploratory Data Analysis
-       │
-       ▼
-SQL Business Queries
-       │
-       ▼
-Power BI Dashboard
-       │
-       ▼
-Business Insights & Recommendations
-```
-
-## 🧹 Data Cleaning
-
-The following preprocessing steps were performed:
-
+## Data Preparation
 - Removed duplicate records.
 - Handled missing values.
-- Converted date columns into proper datetime format.
-- Standardized column names.
-- Checked data types.
-- Exported cleaned dataset for dashboard development.
+- Converted date columns to datetime format.
+- Created Year, Month, and Month Number features.
+- Exported cleaned data for Power BI visualization.
 
-## 📊 Exploratory Data Analysis
+## Dashboard Features
+### KPI Cards
+- Total Sales
+- Total Orders
+- Total Customers
 
-Key analyses performed:
+### Visualizations
+- Monthly Sales Trend
+- Sales by Region
+- Sales by Category
+- Top 10 Products
 
-- Monthly sales trend
-- Sales by category
-- Sales by sub-category
-- Sales by region
-- Top-selling products
-- Customer-wise sales
+### Filters
+- Region
+- Category
+- Year
 
-## 💾 SQL Analysis
+## Dashboard Preview
 
-SQL was used to answer important business questions such as:
+![Sales Dashboard](screenshots/dashboard.png)
 
-- Total sales
-- Sales by region
-- Sales by category
-- Top-selling products
-- Monthly sales trend
-- Customer purchase analysis
-- Average order value
+## Key Insights
+- West region generated the highest sales.
+- Technology category contributed the highest revenue.
+- A small number of products accounted for a significant portion of total sales.
+- Sales showed an upward trend over the analysis period.
 
-## 📈 Dashboard Preview
-
-![Sales Dashboard](images/dashboard.png)
-
-## 📌 Key Performance Indicators (KPIs)
-
-The dashboard tracks the following KPIs:
-
-- 💰 Total Sales
-- 📦 Total Orders
-- 👥 Total Customers
-- 📈 Average Sales per Order
-- 🏆 Top-Selling Category
-- 🌍 Best Performing Region
-
-## 🎛️ Dashboard Features
-
-The Power BI dashboard provides interactive analysis through:
-
-- KPI cards for business metrics
-- Monthly sales trend analysis
-- Sales by category
-- Sales by sub-category
-- Sales by region
-- Top-selling products
-- Interactive slicers for dynamic filtering
-
-## 💡 Business Insights
-
-- Technology generated the highest overall sales.
-- The West region contributed the highest revenue.
-- Furniture recorded lower profitability compared to other categories.
-- A small number of products contributed a large share of total sales.
-- Sales increased during peak seasonal periods.
-
-## 🚀 Business Recommendations
-
-- Increase inventory for high-demand products.
-- Focus marketing campaigns on high-performing regions.
-- Improve pricing or cost management for low-profit categories.
-- Promote underperforming products through targeted offers.
-- Monitor seasonal demand to optimize inventory planning.
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
-Sales-Dashboard-project/
+Sales Dashboard
 │
-├── data/
-├── notebooks/
-├── sql/
-├── dashboard/
-├── images/
-├── docs/
-├── README.md
-├── LICENSE
-├── requirements.txt
-└── .gitignore
+├── data
+│   └── sales_cleaned.csv
+│
+├── notebook
+│   └── analysis.ipynb
+│
+├── dashboard
+│   └── Sales_Dashboard.pbix
+│
+├── screenshots
+│   └── dashboard.png
+│
+└── README.md
 ```
 
-## 🔮 Future Improvements
+## Skills Demonstrated
+- Data Cleaning
+- Data Transformation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Power BI Dashboard Development
+- Business Intelligence Reporting
 
-- Add sales forecasting using machine learning.
-- Build customer segmentation analysis.
-- Create automated data refresh pipelines.
-- Integrate real-time sales data.
-- Expand the dashboard with additional KPIs.
+## Author
+Manojkumar
 
-## 👨‍💻 Author
-
-**Manoj Kumar**
-
-- Aspiring Data Analyst
-- Skilled in SQL, Python, Excel, Power BI, and DAX
-
-GitHub: https://github.com/manojkumar921721-bit
+Aspiring Data Analyst | Python | SQL | Power BI | Excel
+>>>>>>> 2ad4404ca564d2d61da1356403736091112de3dd
